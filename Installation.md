@@ -18,8 +18,7 @@ To install ruby gems from a Gemfile you would need `bundler` which by default co
 
 ### Windows
 
-If on windows, you can follow [this guide](https://jekyllrb.com/docs/windows/). 
-
+If on windows, you can follow [this guide](https://jekyllrb.com/docs/windows/) on how to install jekyll.
 
 ## Deployment
 After you have installed Ruby and cloned the repository deploy the application running the following commands
