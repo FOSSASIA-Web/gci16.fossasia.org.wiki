@@ -1,4 +1,4 @@
-# Prerequisites
+## Prerequisites
 GCI 2016 is built with [jekyll](https://jekyllrb.com/) which comes as a ruby gem. So you need to install Ruby to get started.
 
 [RVM](https://rvm.io/) make it easy to install and manage different versions of Ruby. Install Ruby using RVM by running the following commands
@@ -15,7 +15,7 @@ This installs RVM with the latest stable version of Ruby
 
 To install ruby gems from a Gemfile you would need `bundler` which by default comes with RVM ruby but if isn't present you would need to install it using the command `gem install bundler`.
 
-# Deployment
+## Deployment
 After you have installed Ruby and cloned the repository deploy the application running the following commands
 ```
 # Enter the app directory
@@ -28,4 +28,4 @@ After you have installed Ruby and cloned the repository deploy the application r
 ~/gci16.fossasia.org $ bundle exec jekyll serve
 ```
 
-You are ready to go! Browse to http://localhost:4000 
+You are ready to go! Browse to `http://localhost:4000` 
